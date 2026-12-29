@@ -2,13 +2,16 @@
 
 An ultrasonic sensor measures distance and shows it on a 16x2 LCD. Three LEDs and a buzzer warn you as something gets closer.
 
+## Circuit
+![Smart Parking Sensor Circuit](circuit.jpg)
+
 ## How it works
 - Above 30 cm: green LED, no beep
 - 10 to 30 cm: yellow LED, slow beep
 - Below 10 cm: red LED, fast beep
 
 ## Parts
-Arduino UNO R3, HC-SR04 ultrasonic sensor, JHD 162A 16x2 LCD (no I2C), potentiometer for contrast, 3 LEDs with 220 ohm resistors, active buzzer, breadboard, jumper wires.
+Arduino UNO R3, HC-SR04 ultrasonic sensor, JHD 162A 16x2 LCD (no I2C), potentiometer for contrast, 3 LEDs with 220 ohm resistors, active buzzer, breadboard, jumper wires, power bank (power source).
 
 ## Pins
 - Sensor: TRIG 2, ECHO 3
