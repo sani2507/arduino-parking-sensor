@@ -4,6 +4,8 @@ An ultrasonic sensor measures distance and shows it on a 16x2 LCD. Three LEDs an
 
 ## Circuit
 ![Smart Parking Sensor Circuit](circuit.jpeg)
+## Demo
+[Watch the Demo on LinkedIn](https://lnkd.in/p/gWC6C538)
 
 ## How it works
 - Above 30 cm: green LED, no beep
